@@ -28,9 +28,9 @@ I'm an electronics enthusiast who loves building projects where hardware and sof
       <p><code>ESP32-CAM</code> <code>ESP32</code> <code>Ultrasonic</code> <code>Servo</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚗 Car Monitoring System</h3>
-      <p>Tracks gas leakage, motion and fuel level, and responds to accidents or critical conditions.</p>
-      <p><code>ESP32</code> <code>MPU6050</code> <code>MQ gas</code> <code>Hall</code> <code>Float</code></p>
+      <h3>🚗 <a href="https://github.com/Shrinivas-1/car-monitoring-system">Car Monitoring System</a></h3>
+      <p>Checks the driver's breath before starting, shows live speed and stops the motors after a crash.</p>
+      <p><code>ESP32</code> <code>MPU6050</code> <code>MQ135</code> <code>Hall</code> <code>L298N</code></p>
     </td>
   </tr>
   <tr>
