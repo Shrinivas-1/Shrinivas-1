@@ -35,9 +35,9 @@ I'm an electronics enthusiast who loves building projects where hardware and sof
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔐 RFID Smart Lock</h3>
-      <p>Opens for registered cards and records every entry and exit on a web page.</p>
-      <p><code>ESP32</code> <code>RFID</code> <code>Solenoid</code> <code>Relay</code> <code>I2C LCD</code></p>
+      <h3>🔐 <a href="https://github.com/Shrinivas-1/rfid-smart-lock">RFID Smart Lock</a></h3>
+      <p>Opens for registered cards, locks itself after 5 seconds and sounds an alarm for unknown cards.</p>
+      <p><code>ESP32</code> <code>MFRC522</code> <code>Solenoid</code> <code>Relay</code> <code>Buzzer</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🗳️ Smart Voting System</h3>
