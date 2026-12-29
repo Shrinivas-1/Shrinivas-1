@@ -23,7 +23,7 @@ I'm an electronics enthusiast who loves building projects where hardware and sof
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚧 Smart Toll Booth</h3>
+      <h3>🚧 <a href="https://github.com/Shrinivas-1/smart-toll-booth-system">Smart Toll Booth</a></h3>
       <p>Detects vehicles, operates the gate and keeps number plate history on a web page.</p>
       <p><code>ESP32-CAM</code> <code>ESP32</code> <code>Ultrasonic</code> <code>Servo</code></p>
     </td>
